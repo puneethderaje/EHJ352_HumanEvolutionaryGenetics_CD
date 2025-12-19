@@ -1,0 +1,26 @@
+PLINK v2.00a5.8 AVX2 (21 Nov 2023)
+Options in effect:
+  --freq
+  --keep AFR_sample_ids.txt
+  --out AFR_samples_freq
+  --pfile chr22_snps_uniq
+
+Hostname: tri-login04
+Working directory: /scratch/pderaje/EHJ352
+Start time: Fri Oct 10 13:06:17 2025
+
+Random number seed: 1760115977
+773389 MiB RAM detected, ~674578 available; reserving 386694 MiB for main
+workspace.
+Using up to 192 threads (change this with --threads).
+2504 samples (0 females, 0 males, 2504 ambiguous; 2504 founders) loaded from
+chr22_snps_uniq.psam.
+1055454 variants loaded from chr22_snps_uniq.pvar.
+Note: No phenotype data present.
+--keep: 661 samples remaining.
+661 samples (0 females, 0 males, 661 ambiguous; 661 founders) remaining after
+main filters.
+Calculating allele frequencies... done.
+--freq: Allele frequencies (founders only) written to AFR_samples_freq.afreq .
+
+End time: Fri Oct 10 13:06:17 2025

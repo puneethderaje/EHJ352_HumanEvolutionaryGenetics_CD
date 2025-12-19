@@ -1,0 +1,29 @@
+PLINK v2.00a5.8 AVX2 (21 Nov 2023)
+Options in effect:
+  --extract chr22_random_100000_snps.txt
+  --out chr22_rand100000_pca
+  --pca 10
+  --pfile chr22_snps
+  --threads 4
+
+Hostname: tri-login01
+Working directory: /scratch/pderaje/EHJ352
+Start time: Fri Oct 10 02:23:36 2025
+
+Random number seed: 1760077416
+773383 MiB RAM detected, ~685919 available; reserving 386691 MiB for main
+workspace.
+Using up to 4 compute threads.
+2504 samples (0 females, 0 males, 2504 ambiguous; 2504 founders) loaded from
+chr22_snps.psam.
+1059517 variants loaded from chr22_snps.pvar.
+Note: No phenotype data present.
+--extract: 31789 variants remaining.
+Calculating allele frequencies... done.
+31789 variants remaining after main filters.
+Constructing GRM: done.
+Extracting eigenvalues and eigenvectors... done.
+--pca: Eigenvectors written to chr22_rand100000_pca.eigenvec , and eigenvalues
+written to chr22_rand100000_pca.eigenval .
+
+End time: Fri Oct 10 02:23:46 2025
